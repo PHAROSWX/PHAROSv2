@@ -1,0 +1,13 @@
+{
+  "generated_utc": "2026-12-05T19:08:40.070582+00:00",
+  "icon_run": null,
+  "gefs_run": null,
+  "run_id": "unknown",
+  "n_steps": 25,
+  "n_pts": 45441,
+  "models": [
+    "ecmwf",
+    "gfs",
+    "cmc"
+  ]
+}
